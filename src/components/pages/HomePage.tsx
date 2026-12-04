@@ -34,6 +34,7 @@ import gsap from "gsap";
 import aboutElevateImage from "@/assets/design/about-section/about-elevate.jpg";
 import aboutInnovateImage from "@/assets/design/about-section/about-innovate.jpg";
 import aboutIntegrateImage from "@/assets/design/about-section/about-integrate.jpg";
+import clarisPartnerImage from "@/assets/logo/claris-partner.png";
 import adLogo from "@/assets/client-logo/ad.png";
 import drievLogo from "@/assets/client-logo/driev.png";
 import gbLogo from "@/assets/client-logo/gb.png";
@@ -544,6 +545,11 @@ export default function HomePage({
       <header className={`site-header ${isScrolled ? "is-scrolled" : ""}`}>
         <div className="site-container header-inner">
           <Logo />
+          <img
+            src={assetSrc(clarisPartnerImage)}
+            alt="Claris partner"
+            className="header-extra-img"
+          />
           <nav className="desktop-nav theme-nav" aria-label="Primary navigation">
             {navigationItems.map((item) =>
               item.children.length > 0 ? (

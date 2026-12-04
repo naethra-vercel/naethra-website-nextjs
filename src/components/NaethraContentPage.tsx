@@ -5,8 +5,10 @@ import "@/styles/content.css";
 import { Menu, X, ArrowUpRight } from "lucide-react";
 import { useEffect, useState, type ReactNode } from "react";
 
+import clarisPartnerImage from "@/assets/logo/claris-partner.png";
 import AnimatedCtaButton from "@/components/AnimatedCtaButton";
 import { AnimeSubmenu, NavDropdown } from "@/components/NavDropdown";
+import { assetSrc } from "@/lib/asset-src";
 import { usePrimaryMenu } from "@/hooks/use-primary-menu";
 import { splitPrimaryMenu } from "@/lib/navigation";
 
@@ -28,6 +30,11 @@ export function NaethraContentHeader() {
             height={49}
           />
         </a>
+        <img
+          src={assetSrc(clarisPartnerImage)}
+          alt="Claris partner"
+          className="header-extra-img"
+        />
         <nav className="content-page-nav" aria-label="Primary navigation">
           {navigationItems.map((item) =>
             item.children.length > 0 ? (
