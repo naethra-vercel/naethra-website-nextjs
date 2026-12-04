@@ -80,9 +80,9 @@
 .brand-logo { display: block; width: 17.5rem; max-width: 75vw; height: auto; transition: width 350ms cubic-bezier(0.16, 1, 0.3, 1), transform 350ms cubic-bezier(0.16, 1, 0.3, 1); transform-origin: left center; }
 .site-header.is-scrolled .brand-logo { width: 12rem; }
 .site-page .site-header:not(.is-scrolled) .brand-logo { width: 14.5rem; }
-.header-extra-img { display: block; flex: 0 1 auto; width: auto; height: 22px; max-width: min(17.5rem, 24vw); object-fit: contain; }
+.header-extra-img { display: block; flex: 0 1 auto; width: auto; height: 20px; max-width: min(17.5rem, 24vw); object-fit: contain; }
 .site-header .header-extra-img { margin-left: .75rem; }
-.content-page-header .header-extra-img { margin-left: -.75rem; height: 20px; }
+.content-page-header .header-extra-img { margin-left: -.75rem; height: 18px; }
 @media (max-width: 613px) { .header-extra-img { display: none; } }
 @media (max-width: 1054px) {
   .site-header .theme-nav,
@@ -95,16 +95,21 @@
 @media (min-width: 1053px) and (max-width: 1184px) {
   .site-header .theme-nav { gap: .35rem; margin-right: .5rem; }
   .site-header .theme-nav a { font-size: .64rem; }
-  .header-extra-img { height: 22px; max-width: min(17.5rem, calc(100vw - 924px)); }
-  .content-page-header .header-extra-img { height: 20px; }
+  .header-extra-img { height: 20px; max-width: min(17.5rem, calc(100vw - 924px)); }
+  .content-page-header .header-extra-img { height: 18px; }
   .content-page-header .content-page-nav { gap: .65rem; font-size: .66rem; }
 }
 @media (min-width: 1183px) and (max-width: 1444px) {
   .site-header .theme-nav { gap: .75rem; margin-right: 1rem; }
   .site-header .theme-nav a { font-size: .7rem; }
-  .header-extra-img { height: 22px; max-width: min(17.5rem, calc(100vw - 1002px)); }
-  .content-page-header .header-extra-img { height: 20px; }
+  .header-extra-img { height: 20px; max-width: min(17.5rem, calc(100vw - 1002px)); }
+  .content-page-header .header-extra-img { height: 18px; }
   .content-page-header .content-page-nav { gap: 1rem; font-size: .68rem; }
+}
+@media (min-width: 1088px) and (max-width: 1240px) {
+  .content-page-header .content-page-nav { gap: .35rem; }
+  .content-page-header .content-page-nav > a,
+  .content-page-header .content-page-nav-dropdown > a { white-space: nowrap; }
 }
 .brand-logo-inverse { filter: brightness(0) invert(1); }
 .brand-symbol { display: grid; width: 2rem; height: 2rem; place-items: center; border-radius: 0.5rem; background: var(--blue); color: var(--white); font-size: 1.05rem; font-weight: 600; transform: rotate(-8deg); }
