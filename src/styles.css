@@ -86,7 +86,7 @@
 .desktop-nav { display: flex; align-items: center; gap: 2.25rem; margin-left: auto; margin-right: 2.75rem; font-size: 0.78rem; font-weight: 600; color: var(--muted); }
 .desktop-nav a, .footer-links a { transition: color 180ms ease; }
 .desktop-nav a:hover, .footer-links a:hover { color: var(--orange); }
-.theme-nav { position: absolute; left: 50%; height: 4.15rem; align-items: center; gap: 1.55rem; margin: 0; border: 0; border-radius: 0; background: transparent; padding: 0; color: #202940; transform: translateX(-50%); }
+.theme-nav { height: 4.15rem; align-items: center; gap: 1.55rem; margin: 0 2.75rem 0 auto; border: 0; border-radius: 0; background: transparent; padding: 0; color: #202940; }
 .theme-nav a { display: inline-flex; min-height: 3.8rem; align-items: center; gap: .45rem; color: #202940; font-size: .78rem; font-weight: 650; letter-spacing: .01em; text-transform: uppercase; white-space: nowrap; }
 .theme-nav a:hover { color: var(--nav-accent); }
 .theme-nav .nav-dropdown { height: 4.15rem; }
